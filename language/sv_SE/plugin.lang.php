@@ -10,3 +10,4 @@ $lang['Move down'] = 'Flytta ned';
 $lang['Move left'] = 'Flytta vänster';
 $lang['Move right'] = 'Flytta höger';
 $lang['Move up'] = 'Flytta upp';
+$lang['Linked photos'] = 'Länkade foton';
